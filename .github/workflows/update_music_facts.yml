@@ -3,7 +3,10 @@ name: Daily Music Facts Update
 on:
   schedule:
     - cron: '0 0 * * *' # Runs at midnight UTC
-  workflow_dispatch: # Allows manual trigger
+  workflow_dispatch: # Allows manual trigger 
+permissions:
+  contents: write
+
 
 jobs:
   update-facts:
