@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.yandex.mobile.ads.adapter.admob" >
+
+    <uses-sdk android:minSdkVersion="24" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application>
+        <provider
+            android:name="com.admob.mobileads.AdMobIntegrityCheckProvider"
+            android:authorities="${applicationId}.AdMobIntegrityCheckProvider"
+            android:exported="false" />
+
+        <meta-data
+            android:name="com.yandex.mobile.ads.ENABLE_LOGGING"
+            android:value="false" />
+    </application>
+
+</manifest>

@@ -1,0 +1,131 @@
+<resources>
+    <string name="app_name">Titan Music</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Willkommen bei Titan Music</string>
+    <string name="welcome_subtitle">Erleben Sie Musik mit Neon-Visualisierungen, Songtextsuche und einem leistungsstarken Equalizer.</string>
+    <string name="get_started">JETZT STARTEN</string>
+
+    <!-- Main Menu -->
+    <string name="menu_playlists">PLAYLISTS</string>
+    <string name="menu_library">MUSIKBIBLIOTHEK</string>
+    <string name="menu_now_playing">AKTUELLE WIEDERGABE</string>
+    <string name="menu_browser">WEB-BROWSER</string>
+    <string name="menu_equalizer">EQUALIZER</string>
+    <string name="menu_themes">THEMEN</string>
+    <string name="menu_language">SPRACHE</string>
+    <string name="menu_exit">APP BEENDEN</string>
+
+    <!-- Dialogs General -->
+    <string name="close">Schließen</string>
+    <string name="cancel">ABBRECHEN</string>
+    <string name="done">FERTIG</string>
+    <string name="delete">LÖSCHEN</string>
+    <string name="yes">JA</string>
+
+    <!-- Exit Dialog -->
+    <string name="exit_warning_title">Anwendung beenden</string>
+    <string name="exit_warning_message">Sind Sie sicher, dass Sie die Anwendung beenden möchten?</string>
+
+    <!-- Theme Dialog -->
+    <string name="choose_theme">Thema wählen</string>
+
+    <!-- Language Dialog -->
+    <string name="select_language">Sprache auswählen</string>
+
+    <!-- Browser Screen -->
+    <string name="enter_url_hint">URL eingeben oder suchen...</string>
+    <string name="music_only_download_error">Es können nur Musikdateien heruntergeladen werden</string>
+    <string name="downloading_music">Musik wird heruntergeladen...</string>
+    <string name="downloading_file">%1$s wird heruntergeladen</string>
+    <string name="exit">Beenden</string>
+    <string name="web_back">Zurück</string>
+    <string name="go">Los</string>
+
+    <!-- Playlist Screen -->
+    <string name="playlists_title">Playlists</string>
+    <string name="smart_playlists_header">SMARTE PLAYLISTS</string>
+    <string name="my_playlists_header">MEINE PLAYLISTS</string>
+    <string name="selected_count">%1$d ausgewählt</string>
+    <string name="new_playlist">Neue Playlist</string>
+    <string name="my_playlists_tab">MEINE PLAYLISTS</string>
+    <string name="recently_added_tab">ZULETZT HINZUGEFÜGT</string>
+    <string name="most_played_tab">MEISTGESPIELT</string>
+    <string name="playlist_name_hint">Playlist-Name</string>
+    <string name="create">ERSTELLEN</string>
+    <string name="rename_playlist">Playlist umbenennen</string>
+    <string name="new_name_hint">Neuer Name</string>
+    <string name="rename">UMBENENNEN</string>
+    <string name="add_selected_to_playlist">Ausgewählte zur Playlist hinzufügen</string>
+    <string name="add_to_playlist">Zur Playlist hinzufügen</string>
+    <string name="select_playlists">Playlists auswählen</string>
+
+    <!-- Library Screen -->
+    <string name="library_title">Bibliothek</string>
+    <string name="search_music_hint">Musik suchen...</string>
+    <string name="tab_songs">LIEDER</string>
+    <string name="tab_folders">ORDNER</string>
+    <string name="sort_by">Sortieren nach</string>
+    <string name="sort_title">Titel</string>
+    <string name="sort_artist">Künstler</string>
+    <string name="sort_date">Hinzugefügt am</string>
+    <string name="sort_album">Album</string>
+    <string name="folder_song_count">%1$d Lieder</string>
+
+    <!-- Song Menu -->
+    <string name="play_next">Als nächstes spielen</string>
+    <string name="add_to_queue">Zur Warteschlange hinzufügen</string>
+    <string name="add_remove_playlist">Zu Playlist hinzufügen/entfernen...</string>
+    <string name="change_album_cover">Album-Cover ändern</string>
+    <string name="set_as_ringtone">Als Klingelton festlegen</string>
+    <string name="delete_song">Lied löschen</string>
+    <string name="delete_song_confirm">Lied löschen?</string>
+    <string name="delete_song_warning">Möchten Sie \"%1$s\" wirklich dauerhaft löschen?</string>
+
+    <!-- Ringtone Cutter -->
+    <string name="set_ringtone_range">Klingelton-Bereich festlegen</string>
+    <string name="start_time">Start: %1$s</string>
+    <string name="end_time">Ende: %1$s</string>
+    <string name="range_time">Bereich: %1$s</string>
+    <string name="ringtone_set_success">Klingelton festgelegt: %1$s</string>
+    <string name="ringtone_set_failed">Klingelton konnte nicht festgelegt werden</string>
+
+    <!-- Player Screen -->
+    <string name="select_song_prompt">Wählen Sie ein Lied aus</string>
+    <string name="lyrics_label">Songtexte</string>
+    <string name="visualizer_mode">VISUALIZER</string>
+    <string name="lyrics_mode">SONGTEXTE</string>
+    <string name="album_art_mode">ALBUM-COVER</string>
+    <string name="searching_lyrics">Suchen...</string>
+    <string name="bar_graphs_category">BALKENDIAGRAMME</string>
+    <string name="ring_wave_category">RING &amp; WELLE</string>
+    <string name="neon_bubbles_category">NEON-BLASEN</string>
+    <string name="settings_label">Einstellungen</string>
+    <string name="volume_label">Lautstärke</string>
+    <string name="equalizer_label">Equalizer</string>
+    <string name="synchronizing">SYNCHRONISIERE...</string>
+    <string name="no_lyrics_found">Keine Songtexte gefunden für\n%1$s</string>
+    <string name="search_lyrics_hint">Songtexte suchen...</string>
+
+    <!-- Equalizer Dialog -->
+    <string name="settings_eq_title">Einstellungen &amp; EQ</string>
+    <string name="sleep_timer_title">SLEEP-TIMER</string>
+    <string name="sleep_timer_active">Aktiv: %1$02d:%2$02d</string>
+    <string name="sleep_timer_off">Aus</string>
+    <string name="off_label">AUS</string>
+    <string name="equalizer_presets_title">EQUALIZER-PRESETS</string>
+    <string name="special_effects_title">SPEZIALEFFEKTE</string>
+    <string name="bass_boost_title">BASS-BOOST</string>
+    <string name="virtualizer_title">VIRTUALIZER (3D)</string>
+    <string name="manual_bands_title">MANUELLE BÄNDER</string>
+    <string name="eq_not_available">Equalizer noch nicht verfügbar. Spielen Sie ein Lied ab.</string>
+    <string name="visualization_title">VISUALISIERUNG</string>
+    <string name="visualization_desc">Visualisierung ist auf dem LCD aktiv. Tippen Sie darauf, um den Modus zu ändern.</string>
+
+    <!-- Permissions -->
+    <string name="permissions_required">Berechtigungen zum Abspielen von Musik erforderlich.</string>
+
+    <!-- Mock -->
+    <string name="mock_player_active">Neon Music Player Aktiv</string>
+    <string name="mock_enjoy_visual">Viel Spaß mit der Visualisierung...</string>
+</resources>

@@ -1,0 +1,131 @@
+<resources>
+    <string name="app_name">Titan Music</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">欢迎来到 Titan Music</string>
+    <string name="welcome_subtitle">体验霓虹可视化、歌词搜索和强大的均衡器。</string>
+    <string name="get_started">开始体验</string>
+
+    <!-- Main Menu -->
+    <string name="menu_playlists">播放列表</string>
+    <string name="menu_library">音乐库</string>
+    <string name="menu_now_playing">正在播放</string>
+    <string name="menu_browser">浏览器</string>
+    <string name="menu_equalizer">均衡器</string>
+    <string name="menu_themes">主题</string>
+    <string name="menu_language">语言</string>
+    <string name="menu_exit">退出应用</string>
+
+    <!-- Dialogs General -->
+    <string name="close">关闭</string>
+    <string name="cancel">取消</string>
+    <string name="done">完成</string>
+    <string name="delete">删除</string>
+    <string name="yes">是</string>
+
+    <!-- Exit Dialog -->
+    <string name="exit_warning_title">退出应用</string>
+    <string name="exit_warning_message">确定要退出应用吗？</string>
+
+    <!-- Theme Dialog -->
+    <string name="choose_theme">选择主题</string>
+
+    <!-- Language Dialog -->
+    <string name="select_language">选择语言</string>
+
+    <!-- Browser Screen -->
+    <string name="enter_url_hint">输入网址或搜索...</string>
+    <string name="music_only_download_error">仅支持下载音乐文件</string>
+    <string name="downloading_music">正在下载音乐...</string>
+    <string name="downloading_file">正在下载 %1$s</string>
+    <string name="exit">退出</string>
+    <string name="web_back">后退</string>
+    <string name="go">前往</string>
+
+    <!-- Playlist Screen -->
+    <string name="playlists_title">播放列表</string>
+    <string name="smart_playlists_header">智能播放列表</string>
+    <string name="my_playlists_header">我的播放列表</string>
+    <string name="selected_count">已选择 %1$d</string>
+    <string name="new_playlist">新建列表</string>
+    <string name="my_playlists_tab">我的列表</string>
+    <string name="recently_added_tab">最近添加</string>
+    <string name="most_played_tab">最多播放</string>
+    <string name="playlist_name_hint">列表名称</string>
+    <string name="create">创建</string>
+    <string name="rename_playlist">重命名列表</string>
+    <string name="new_name_hint">新名称</string>
+    <string name="rename">重命名</string>
+    <string name="add_selected_to_playlist">添加到列表</string>
+    <string name="add_to_playlist">添加到列表</string>
+    <string name="select_playlists">选择列表</string>
+
+    <!-- Library Screen -->
+    <string name="library_title">音乐库</string>
+    <string name="search_music_hint">搜索音乐...</string>
+    <string name="tab_songs">歌曲</string>
+    <string name="tab_folders">文件夹</string>
+    <string name="sort_by">排序方式</string>
+    <string name="sort_title">标题</string>
+    <string name="sort_artist">艺术家</string>
+    <string name="sort_date">添加日期</string>
+    <string name="sort_album">专辑</string>
+    <string name="folder_song_count">%1$d 首歌曲</string>
+
+    <!-- Song Menu -->
+    <string name="play_next">插播下一首</string>
+    <string name="add_to_queue">添加到队列</string>
+    <string name="add_remove_playlist">添加/移除列表...</string>
+    <string name="change_album_cover">修改封面</string>
+    <string name="set_as_ringtone">设为铃声</string>
+    <string name="delete_song">删除歌曲</string>
+    <string name="delete_song_confirm">删除歌曲？</string>
+    <string name="delete_song_warning">确定要永久删除 \"%1$s\" 吗？此操作无法撤销。</string>
+
+    <!-- Ringtone Cutter -->
+    <string name="set_ringtone_range">设置铃声范围</string>
+    <string name="start_time">开始: %1$s</string>
+    <string name="end_time">结束: %1$s</string>
+    <string name="range_time">长度: %1$s</string>
+    <string name="ringtone_set_success">铃声设置成功: %1$s</string>
+    <string name="ringtone_set_failed">铃声设置失败</string>
+
+    <!-- Player Screen -->
+    <string name="select_song_prompt">请选择歌曲</string>
+    <string name="lyrics_label">歌词</string>
+    <string name="visualizer_mode">可视化</string>
+    <string name="lyrics_mode">歌词</string>
+    <string name="album_art_mode">封面</string>
+    <string name="searching_lyrics">正在搜索...</string>
+    <string name="bar_graphs_category">柱状图</string>
+    <string name="ring_wave_category">环与波</string>
+    <string name="neon_bubbles_category">霓虹气泡</string>
+    <string name="settings_label">设置</string>
+    <string name="volume_label">音量</string>
+    <string name="equalizer_label">均衡器</string>
+    <string name="synchronizing">同步中...</string>
+    <string name="no_lyrics_found">未找到歌词\n%1$s</string>
+    <string name="search_lyrics_hint">搜索歌词...</string>
+
+    <!-- Equalizer Dialog -->
+    <string name="settings_eq_title">设置与均衡器</string>
+    <string name="sleep_timer_title">睡眠定时</string>
+    <string name="sleep_timer_active">剩余: %1$02d:%2$02d</string>
+    <string name="sleep_timer_off">已关闭</string>
+    <string name="off_label">关闭</string>
+    <string name="equalizer_presets_title">均衡器预设</string>
+    <string name="special_effects_title">音效</string>
+    <string name="bass_boost_title">低音增强</string>
+    <string name="virtualizer_title">环绕音 (3D)</string>
+    <string name="manual_bands_title">手动调节</string>
+    <string name="eq_not_available">均衡器暂不可用，请先播放歌曲。</string>
+    <string name="visualization_title">可视化</string>
+    <string name="visualization_desc">可视化在播放界面的LCD面板中运行。点击LCD面板可切换模式。</string>
+
+    <!-- Permissions -->
+    <string name="permissions_required">播放音乐需要相关权限。</string>
+
+    <!-- Mock -->
+    <string name="mock_player_active">Neon Music Player 已激活</string>
+    <string name="mock_enjoy_visual">请欣赏音乐可视化...</string>
+</resources>

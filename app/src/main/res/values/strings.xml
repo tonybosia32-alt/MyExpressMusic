@@ -1,0 +1,141 @@
+<resources>
+    <string name="app_name">Titan Music</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Welcome to Titan Music</string>
+    <string name="welcome_subtitle">Experience music with neon visualizations, lyrics search, and powerful equalizer.</string>
+    <string name="get_started">GET STARTED</string>
+
+    <!-- Main Menu -->
+    <string name="menu_playlists">PLAYLISTS</string>
+    <string name="menu_library">MUSIC LIBRARY</string>
+    <string name="menu_now_playing">NOW PLAYING</string>
+    <string name="menu_browser">WEB BROWSER</string>
+    <string name="menu_equalizer">EQUALIZER</string>
+    <string name="menu_themes">THEMES</string>
+    <string name="menu_language">LANGUAGE</string>
+    <string name="menu_exit">EXIT APP</string>
+
+    <!-- Dialogs General -->
+    <string name="close">Close</string>
+    <string name="cancel">CANCEL</string>
+    <string name="done">DONE</string>
+    <string name="delete">DELETE</string>
+    <string name="yes">YES</string>
+
+    <!-- Exit Dialog -->
+    <string name="exit_warning_title">Exit Application</string>
+    <string name="exit_warning_message">Are you sure you want to exit the application?</string>
+
+    <!-- Theme Dialog -->
+    <string name="choose_theme">Choose Theme</string>
+
+    <!-- Language Dialog -->
+    <string name="select_language">Select Language</string>
+
+    <!-- Browser Screen -->
+    <string name="enter_url_hint">Enter URL or search...</string>
+    <string name="music_only_download_error">Only music files can be downloaded</string>
+    <string name="downloading_music">Downloading music...</string>
+    <string name="downloading_file">Downloading %1$s</string>
+    <string name="exit">Exit</string>
+    <string name="web_back">Web Back</string>
+    <string name="go">Go</string>
+
+    <!-- Playlist Screen -->
+    <string name="playlists_title">PLAYLISTS</string>
+    <string name="smart_playlists_header">SMART PLAYLISTS</string>
+    <string name="my_playlists_header">MY PLAYLISTS</string>
+    <string name="selected_count">%1$d Selected</string>
+    <string name="new_playlist">New Playlist</string>
+    <string name="my_playlists_tab">MY PLAYLISTS</string>
+    <string name="recently_added_tab">RECENTLY ADDED</string>
+    <string name="most_played_tab">MOST PLAYED</string>
+    <string name="playlist_name_hint">Playlist Name</string>
+    <string name="create">CREATE</string>
+    <string name="rename_playlist">Rename Playlist</string>
+    <string name="new_name_hint">New Name</string>
+    <string name="rename">RENAME</string>
+    <string name="add_selected_to_playlist">Add Selected to Playlist</string>
+    <string name="add_to_playlist">Add to Playlist</string>
+    <string name="select_playlists">Select Playlists</string>
+
+    <!-- Library Screen -->
+    <string name="library_title">Library</string>
+    <string name="search_music_hint">Search Music...</string>
+    <string name="tab_songs">SONGS</string>
+    <string name="tab_folders">FOLDERS</string>
+    <string name="sort_by">Sort by</string>
+    <string name="sort_title">Title</string>
+    <string name="sort_artist">Artist</string>
+    <string name="sort_date">Date Added</string>
+    <string name="sort_album">Album</string>
+    <string name="folder_song_count">%1$d songs</string>
+
+    <!-- Song Menu -->
+    <string name="play_next">Play Next</string>
+    <string name="add_to_queue">Add to Queue</string>
+    <string name="add_remove_playlist">Add / Remove from Playlist...</string>
+    <string name="change_album_cover">Change Album Cover</string>
+    <string name="set_as_ringtone">Set as Ringtone</string>
+    <string name="delete_song">Delete Song</string>
+    <string name="delete_song_confirm">Delete Song?</string>
+    <string name="delete_song_warning">Are you sure you want to permanently delete \"%1$s\"? This action cannot be undone.</string>
+    <string name="delete_playlist_confirm">Delete Playlist?</string>
+    <string name="delete_playlist_warning">Are you sure you want to delete the playlist \"%1$s\"? The songs will not be deleted.</string>
+
+    <!-- Ringtone Cutter -->
+    <string name="set_ringtone_range">Set Ringtone Range</string>
+    <string name="start_time">Start: %1$s</string>
+    <string name="end_time">End: %1$s</string>
+    <string name="range_time">Range: %1$s</string>
+    <string name="ringtone_set_success">Ringtone set: %1$s</string>
+    <string name="ringtone_set_failed">Failed to set ringtone</string>
+
+    <!-- Player Screen -->
+    <string name="select_song_prompt">Select a song</string>
+    <string name="lyrics_label">Lyrics</string>
+    <string name="visualizer_mode">VISUALIZER</string>
+    <string name="lyrics_mode">LYRICS</string>
+    <string name="album_art_mode">ALBUM ART</string>
+    <string name="searching_lyrics">Searching...</string>
+    <string name="bar_graphs_category">BAR GRAPHS</string>
+    <string name="ring_wave_category">RING &amp; WAVE</string>
+    <string name="dna_crystal_category">DNA &amp; CRYSTAL</string>
+    <string name="particles_category">PARTICLES</string>
+    <string name="glow_peak_category">GLOW &amp; PEAK</string>
+    <string name="settings_label">Settings</string>
+    <string name="volume_label">Volume</string>
+    <string name="equalizer_label">Equalizer</string>
+    <string name="synchronizing">SYNCHRONIZING...</string>
+    <string name="no_lyrics_found">No lyrics found for\n%1$s</string>
+    <string name="search_lyrics_hint">Search lyrics...</string>
+
+    <!-- Equalizer Dialog -->
+    <string name="settings_eq_title">Settings &amp; EQ</string>
+    <string name="sleep_timer_title">SLEEP TIMER</string>
+    <string name="sleep_timer_active">Active: %1$02d:%2$02d</string>
+    <string name="sleep_timer_off">Off</string>
+    <string name="off_label">OFF</string>
+    <string name="equalizer_presets_title">EQUALIZER PRESETS</string>
+    <string name="special_effects_title">SPECIAL EFFECTS</string>
+    <string name="bass_boost_title">BASS BOOST</string>
+    <string name="virtualizer_title">VIRTUALIZER (3D)</string>
+    <string name="manual_bands_title">MANUAL BANDS</string>
+    <string name="eq_not_available">Equalizer not available yet. Play a song first.</string>
+    <string name="visualization_title">VISUALIZATION</string>
+    <string name="visualization_desc">Visualization is active on the Now Playing screen LCD. Switch modes by tapping the LCD panel.</string>
+
+    <!-- Permissions -->
+    <string name="permissions_required">Permissions required to play music.</string>
+
+    <!-- Lyric Engine / Mock -->
+    <string name="mock_music_label">Music: %1$s</string>
+    <string name="mock_artist_label">Artist: %1$s</string>
+    <string name="mock_sources_checked">Checked %1$d sources:</string>
+    <string name="mock_not_found">Lyrics not found online.</string>
+    <string name="mock_playing_local">Playing from local storage.</string>
+    <string name="mock_online_not_found">Online lyrics not found.</string>
+    <string name="mock_player_active">Neon Music Player Active</string>
+    <string name="mock_enjoy_visual">Enjoy the visualization...</string>
+</resources>

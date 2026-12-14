@@ -1,0 +1,131 @@
+<resources>
+    <string name="app_name">تيتان ميوزك</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">مرحباً بك في تيتان ميوزك</string>
+    <string name="welcome_subtitle">استمتع بالموسيقى مع مؤثرات النيون البصرية، والبحث عن كلمات الأغاني، ومعادل صوت قوي.</string>
+    <string name="get_started">ابدأ الآن</string>
+
+    <!-- Main Menu -->
+    <string name="menu_playlists">قوائم التشغيل</string>
+    <string name="menu_library">المكتبة الموسيقية</string>
+    <string name="menu_now_playing">يعمل الآن</string>
+    <string name="menu_browser">المتصفح</string>
+    <string name="menu_equalizer">معادل الصوت</string>
+    <string name="menu_themes">السمات</string>
+    <string name="menu_language">اللغة</string>
+    <string name="menu_exit">خروج</string>
+
+    <!-- Dialogs General -->
+    <string name="close">إغلاق</string>
+    <string name="cancel">إلغاء</string>
+    <string name="done">تم</string>
+    <string name="delete">حذف</string>
+    <string name="yes">نعم</string>
+
+    <!-- Exit Dialog -->
+    <string name="exit_warning_title">خروج من التطبيق</string>
+    <string name="exit_warning_message">هل أنت متأكد أنك تريد الخروج من التطبيق؟</string>
+
+    <!-- Theme Dialog -->
+    <string name="choose_theme">اختر سمة</string>
+
+    <!-- Language Dialog -->
+    <string name="select_language">اختر اللغة</string>
+
+    <!-- Browser Screen -->
+    <string name="enter_url_hint">أدخل الرابط أو ابحث...</string>
+    <string name="music_only_download_error">يمكن تحميل ملفات الموسيقى فقط</string>
+    <string name="downloading_music">جاري تحميل الموسيقى...</string>
+    <string name="downloading_file">جاري تحميل %1$s</string>
+    <string name="exit">خروج</string>
+    <string name="web_back">رجوع</string>
+    <string name="go">انطلق</string>
+
+    <!-- Playlist Screen -->
+    <string name="playlists_title">قوائم التشغيل</string>
+    <string name="smart_playlists_header">قوائم التشغيل الذكية</string>
+    <string name="my_playlists_header">قوائم التشغيل الخاصة بي</string>
+    <string name="selected_count">%1$d تم اختيارها</string>
+    <string name="new_playlist">قائمة جديدة</string>
+    <string name="my_playlists_tab">قوائمي</string>
+    <string name="recently_added_tab">أضيف حديثاً</string>
+    <string name="most_played_tab">الأكثر استماعاً</string>
+    <string name="playlist_name_hint">اسم القائمة</string>
+    <string name="create">إنشاء</string>
+    <string name="rename_playlist">إعادة تسمية</string>
+    <string name="new_name_hint">الاسم الجديد</string>
+    <string name="rename">تعديل</string>
+    <string name="add_selected_to_playlist">إضافة المختار إلى القائمة</string>
+    <string name="add_to_playlist">إضافة إلى قائمة التشغيل</string>
+    <string name="select_playlists">اختر القوائم</string>
+
+    <!-- Library Screen -->
+    <string name="library_title">المكتبة</string>
+    <string name="search_music_hint">ابحث عن موسيقى...</string>
+    <string name="tab_songs">الأغاني</string>
+    <string name="tab_folders">المجلدات</string>
+    <string name="sort_by">ترتيب حسب</string>
+    <string name="sort_title">العنوان</string>
+    <string name="sort_artist">الفنان</string>
+    <string name="sort_date">تاريخ الإضافة</string>
+    <string name="sort_album">الألبوم</string>
+    <string name="folder_song_count">%1$d أغاني</string>
+
+    <!-- Song Menu -->
+    <string name="play_next">تشغيل التالي</string>
+    <string name="add_to_queue">إضافة إلى الطابور</string>
+    <string name="add_remove_playlist">إضافة / إزالة من القائمة...</string>
+    <string name="change_album_cover">تغيير الغلاف</string>
+    <string name="set_as_ringtone">تعيين كنغمة رنين</string>
+    <string name="delete_song">حذف الأغنية</string>
+    <string name="delete_song_confirm">حذف الأغنية؟</string>
+    <string name="delete_song_warning">هل أنت متأكد أنك تريد حذف \"%1$s\" نهائياً؟</string>
+
+    <!-- Ringtone Cutter -->
+    <string name="set_ringtone_range">ضبط نطاق النغمة</string>
+    <string name="start_time">البداية: %1$s</string>
+    <string name="end_time">النهاية: %1$s</string>
+    <string name="range_time">المدة: %1$s</string>
+    <string name="ringtone_set_success">تم تعيين النغمة: %1$s</string>
+    <string name="ringtone_set_failed">فشل تعيين نغمة الرنين</string>
+
+    <!-- Player Screen -->
+    <string name="select_song_prompt">اختر أغنية</string>
+    <string name="lyrics_label">الكلمات</string>
+    <string name="visualizer_mode">المؤثرات البصرية</string>
+    <string name="lyrics_mode">كلمات الأغاني</string>
+    <string name="album_art_mode">غلاف الألبوم</string>
+    <string name="searching_lyrics">جاري البحث...</string>
+    <string name="bar_graphs_category">أعمدة بيانية</string>
+    <string name="ring_wave_category">حلقة وموجة</string>
+    <string name="neon_bubbles_category">فقاعات نيون</string>
+    <string name="settings_label">إعدادات</string>
+    <string name="volume_label">الصوت</string>
+    <string name="equalizer_label">معادل الصوت</string>
+    <string name="synchronizing">جاري المزامنة...</string>
+    <string name="no_lyrics_found">لم يتم العثور على كلمات لـ\n%1$s</string>
+    <string name="search_lyrics_hint">بحث عن الكلمات...</string>
+
+    <!-- Equalizer Dialog -->
+    <string name="settings_eq_title">الإعدادات والمعادل</string>
+    <string name="sleep_timer_title">مؤقت النوم</string>
+    <string name="sleep_timer_active">نشط: %1$02d:%2$02d</string>
+    <string name="sleep_timer_off">مغلق</string>
+    <string name="off_label">إيقاف</string>
+    <string name="equalizer_presets_title">جاهزية المعادل</string>
+    <string name="special_effects_title">مؤثرات خاصة</string>
+    <string name="bass_boost_title">تضخيم الباس</string>
+    <string name="virtualizer_title">تجسيم الصوت (3D)</string>
+    <string name="manual_bands_title">تعديل يدوي</string>
+    <string name="eq_not_available">المعادل غير متاح حالياً. قم بتشغيل أغنية أولاً.</string>
+    <string name="visualization_title">المؤثرات البصرية</string>
+    <string name="visualization_desc">المؤثرات البصرية نشطة على لوحة LCD. اضغط على اللوحة لتغيير النمط.</string>
+
+    <!-- Permissions -->
+    <string name="permissions_required">الأذونات مطلوبة لتشغيل الموسيقى.</string>
+
+    <!-- Mock -->
+    <string name="mock_player_active">مشغل موسيقى نيون نشط</string>
+    <string name="mock_enjoy_visual">استمتع بالمؤثرات البصرية...</string>
+</resources>

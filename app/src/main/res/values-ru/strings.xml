@@ -1,0 +1,131 @@
+<resources>
+    <string name="app_name">Titan Music</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Добро пожаловать в Titan Music</string>
+    <string name="welcome_subtitle">Наслаждайтесь музыкой с неоновыми визуализациями, поиском текстов и мощным эквалайзером.</string>
+    <string name="get_started">НАЧАТЬ</string>
+
+    <!-- Main Menu -->
+    <string name="menu_playlists">ПЛЕЙЛИСТЫ</string>
+    <string name="menu_library">БИБЛИОТЕКА</string>
+    <string name="menu_now_playing">СЕЙЧАС ИГРАЕТ</string>
+    <string name="menu_browser">БРАУЗЕР</string>
+    <string name="menu_equalizer">ЭКВАЛАЙЗЕР</string>
+    <string name="menu_themes">ТЕМЫ</string>
+    <string name="menu_language">ЯЗЫК</string>
+    <string name="menu_exit">ВЫХОД</string>
+
+    <!-- Dialogs General -->
+    <string name="close">Закрыть</string>
+    <string name="cancel">ОТМЕНА</string>
+    <string name="done">ГОТОВО</string>
+    <string name="delete">УДАЛИТЬ</string>
+    <string name="yes">ДА</string>
+
+    <!-- Exit Dialog -->
+    <string name="exit_warning_title">Выйти из приложения</string>
+    <string name="exit_warning_message">Вы уверены, что хотите выйти из приложения?</string>
+
+    <!-- Theme Dialog -->
+    <string name="choose_theme">Выберите тему</string>
+
+    <!-- Language Dialog -->
+    <string name="select_language">Выберите язык</string>
+
+    <!-- Browser Screen -->
+    <string name="enter_url_hint">Введите URL или поиск...</string>
+    <string name="music_only_download_error">Можно скачивать только музыкальные файлы</string>
+    <string name="downloading_music">Загрузка музыки...</string>
+    <string name="downloading_file">Загрузка %1$s</string>
+    <string name="exit">Выход</string>
+    <string name="web_back">Назад</string>
+    <string name="go">Перейти</string>
+
+    <!-- Playlist Screen -->
+    <string name="playlists_title">Плейлисты</string>
+    <string name="smart_playlists_header">УМНЫЕ ПЛЕЙЛИСТЫ</string>
+    <string name="my_playlists_header">МОИ ПЛЕЙЛИСТЫ</string>
+    <string name="selected_count">Выбрано: %1$d</string>
+    <string name="new_playlist">Новый плейлист</string>
+    <string name="my_playlists_tab">МОИ ПЛЕЙЛИСТЫ</string>
+    <string name="recently_added_tab">НЕДАВНИЕ</string>
+    <string name="most_played_tab">ПОПУЛЯРНЫЕ</string>
+    <string name="playlist_name_hint">Название плейлиста</string>
+    <string name="create">СОЗДАТЬ</string>
+    <string name="rename_playlist">Переименовать</string>
+    <string name="new_name_hint">Новое название</string>
+    <string name="rename">ОК</string>
+    <string name="add_selected_to_playlist">Добавить выбранное в плейлист</string>
+    <string name="add_to_playlist">Добавить в плейлист</string>
+    <string name="select_playlists">Выберите плейлисты</string>
+
+    <!-- Library Screen -->
+    <string name="library_title">Библиотека</string>
+    <string name="search_music_hint">Поиск музыки...</string>
+    <string name="tab_songs">ПЕСНИ</string>
+    <string name="tab_folders">ПАПКИ</string>
+    <string name="sort_by">Сортировка</string>
+    <string name="sort_title">Название</string>
+    <string name="sort_artist">Исполнитель</string>
+    <string name="sort_date">Дата добавления</string>
+    <string name="sort_album">Альбом</string>
+    <string name="folder_song_count">Песен: %1$d</string>
+
+    <!-- Song Menu -->
+    <string name="play_next">Играть следующей</string>
+    <string name="add_to_queue">Добавить в очередь</string>
+    <string name="add_remove_playlist">Добавить / Удалить из плейлиста...</string>
+    <string name="change_album_cover">Изменить обложку</string>
+    <string name="set_as_ringtone">Установить как рингтон</string>
+    <string name="delete_song">Удалить песню</string>
+    <string name="delete_song_confirm">Удалить песню?</string>
+    <string name="delete_song_warning">Вы уверены, что хотите навсегда удалить \"%1$s\"?</string>
+
+    <!-- Ringtone Cutter -->
+    <string name="set_ringtone_range">Настроить рингтон</string>
+    <string name="start_time">Начало: %1$s</string>
+    <string name="end_time">Конец: %1$s</string>
+    <string name="range_time">Длительность: %1$s</string>
+    <string name="ringtone_set_success">Рингтон установлен: %1$s</string>
+    <string name="ringtone_set_failed">Ошибка при установке рингтона</string>
+
+    <!-- Player Screen -->
+    <string name="select_song_prompt">Выберите песню</string>
+    <string name="lyrics_label">Тексты</string>
+    <string name="visualizer_mode">ВИЗУАЛИЗАТОР</string>
+    <string name="lyrics_mode">ТЕКСТЫ</string>
+    <string name="album_art_mode">ОБЛОЖКА</string>
+    <string name="searching_lyrics">Поиск...</string>
+    <string name="bar_graphs_category">ГРАФИКИ</string>
+    <string name="ring_wave_category">КОЛЬЦО И ВОЛНА</string>
+    <string name="neon_bubbles_category">НЕОНОВЫЕ ПУЗЫРЬКИ</string>
+    <string name="settings_label">Настройки</string>
+    <string name="volume_label">Громкость</string>
+    <string name="equalizer_label">Эквалайзер</string>
+    <string name="synchronizing">СИНХРОНИЗАЦИЯ...</string>
+    <string name="no_lyrics_found">Текст песни не найден для\n%1$s</string>
+    <string name="search_lyrics_hint">Поиск текста песни...</string>
+
+    <!-- Equalizer Dialog -->
+    <string name="settings_eq_title">Настройки и EQ</string>
+    <string name="sleep_timer_title">ТАЙМЕР СНА</string>
+    <string name="sleep_timer_active">Активен: %1$02d:%2$02d</string>
+    <string name="sleep_timer_off">Выкл</string>
+    <string name="off_label">ВЫКЛ</string>
+    <string name="equalizer_presets_title">ПРЕСЕТЫ ЭКВАЛАЙЗЕРА</string>
+    <string name="special_effects_title">СПЕЦЭФФЕКТЫ</string>
+    <string name="bass_boost_title">УСИЛЕНИЕ БАСА</string>
+    <string name="virtualizer_title">ВИРТУАЛИЗАТОР (3D)</string>
+    <string name="manual_bands_title">РУЧНАЯ НАСТРОЙКА</string>
+    <string name="eq_not_available">Эквалайзер пока не доступен. Сначала включите песню.</string>
+    <string name="visualization_title">ВИЗУАЛИЗАЦИЯ</string>
+    <string name="visualization_desc">Визуализация активна на ЖК-панели экрана проигрывателя. Нажмите на неё, чтобы сменить режим.</string>
+
+    <!-- Permissions -->
+    <string name="permissions_required">Для воспроизведения музыки требуются разрешения.</string>
+
+    <!-- Mock -->
+    <string name="mock_player_active">Neon Music Player активен</string>
+    <string name="mock_enjoy_visual">Наслаждайтесь визуализацией...</string>
+</resources>

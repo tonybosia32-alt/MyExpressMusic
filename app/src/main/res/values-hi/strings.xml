@@ -1,0 +1,131 @@
+<resources>
+    <string name="app_name">Titan Music</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Titan Music में आपका स्वागत है</string>
+    <string name="welcome_subtitle">नियॉन विज़ुअलाइज़ेशन, लिरिक्स सर्च और शक्तिशाली इक्वलाइज़र के साथ संगीत का अनुभव करें।</string>
+    <string name="get_started">शुरू करें</string>
+
+    <!-- Main Menu -->
+    <string name="menu_playlists">प्लेलिस्ट</string>
+    <string name="menu_library">म्यूजिक लाइब्रेरी</string>
+    <string name="menu_now_playing">अभी बज रहा है</string>
+    <string name="menu_browser">वेब ब्राउज़र</string>
+    <string name="menu_equalizer">इक्वलाइज़र</string>
+    <string name="menu_themes">थीम</string>
+    <string name="menu_language">भाषा</string>
+    <string name="menu_exit">ऐप बंद करें</string>
+
+    <!-- Dialogs General -->
+    <string name="close">बंद करें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="done">हो गया</string>
+    <string name="delete">हटाएं</string>
+    <string name="yes">हाँ</string>
+
+    <!-- Exit Dialog -->
+    <string name="exit_warning_title">एप्लिकेशन बंद करें</string>
+    <string name="exit_warning_message">क्या आप वाकई एप्लिकेशन बंद करना चाहते हैं?</string>
+
+    <!-- Theme Dialog -->
+    <string name="choose_theme">थीम चुनें</string>
+
+    <!-- Language Dialog -->
+    <string name="select_language">भाषा चुनें</string>
+
+    <!-- Browser Screen -->
+    <string name="enter_url_hint">URL डालें या खोजें...</string>
+    <string name="music_only_download_error">केवल संगीत फ़ाइलें डाउनलोड की जा सकती हैं</string>
+    <string name="downloading_music">संगीत डाउनलोड हो रहा है...</string>
+    <string name="downloading_file">%1$s डाउनलोड हो रहा है</string>
+    <string name="exit">बाहर निकलें</string>
+    <string name="web_back">पीछे</string>
+    <string name="go">जाओ</string>
+
+    <!-- Playlist Screen -->
+    <string name="playlists_title">प्लेलिस्ट</string>
+    <string name="smart_playlists_header">स्मार्ट प्लेलिस्ट</string>
+    <string name="my_playlists_header">मेरी प्लेलिस्ट</string>
+    <string name="selected_count">%1$d चयनित</string>
+    <string name="new_playlist">नई प्लेलिस्ट</string>
+    <string name="my_playlists_tab">मेरी प्लेलिस्ट</string>
+    <string name="recently_added_tab">हाल ही में जोड़ा गया</string>
+    <string name="most_played_tab">सबसे ज्यादा सुना गया</string>
+    <string name="playlist_name_hint">प्लेलिस्ट का नाम</string>
+    <string name="create">बनाएं</string>
+    <string name="rename_playlist">प्लेलिस्ट का नाम बदलें</string>
+    <string name="new_name_hint">नया नाम</string>
+    <string name="rename">नाम बदलें</string>
+    <string name="add_selected_to_playlist">चयनित को प्लेलिस्ट में जोड़ें</string>
+    <string name="add_to_playlist">प्लेलिस्ट में जोड़ें</string>
+    <string name="select_playlists">प्लेलिस्ट चुनें</string>
+
+    <!-- Library Screen -->
+    <string name="library_title">लाइब्रेरी</string>
+    <string name="search_music_hint">संगीत खोजें...</string>
+    <string name="tab_songs">गाने</string>
+    <string name="tab_folders">फ़ोल्डर</string>
+    <string name="sort_by">क्रमबद्ध करें</string>
+    <string name="sort_title">शीर्षक</string>
+    <string name="sort_artist">कलाकार</string>
+    <string name="sort_date">जोड़ने की तिथि</string>
+    <string name="sort_album">एल्बम</string>
+    <string name="folder_song_count">%1$d गाने</string>
+
+    <!-- Song Menu -->
+    <string name="play_next">अगला बजाएं</string>
+    <string name="add_to_queue">कतार में जोड़ें</string>
+    <string name="add_remove_playlist">प्लेलिस्ट में जोड़ें / हटाएं...</string>
+    <string name="change_album_cover">एल्बम कवर बदलें</string>
+    <string name="set_as_ringtone">रिंगटोन के रूप में सेट करें</string>
+    <string name="delete_song">गाना हटाएं</string>
+    <string name="delete_song_confirm">गाना हटाएं?</string>
+    <string name="delete_song_warning">क्या आप वाकई \"%1$s\" को स्थायी रूप से हटाना चाहते हैं?</string>
+
+    <!-- Ringtone Cutter -->
+    <string name="set_ringtone_range">रिंगटोन रेंज सेट करें</string>
+    <string name="start_time">आरंभ: %1$s</string>
+    <string name="end_time">समाप्त: %1$s</string>
+    <string name="range_time">रेंज: %1$s</string>
+    <string name="ringtone_set_success">रिंगटोन सेट: %1$s</string>
+    <string name="ringtone_set_failed">रिंगtone सेट करने में विफल</string>
+
+    <!-- Player Screen -->
+    <string name="select_song_prompt">गाना चुनें</string>
+    <string name="lyrics_label">लिरिक्स</string>
+    <string name="visualizer_mode">विज़ुअलाइज़ेशन</string>
+    <string name="lyrics_mode">लिरिक्स</string>
+    <string name="album_art_mode">एल्बम आर्ट</string>
+    <string name="searching_lyrics">खोज रहे हैं...</string>
+    <string name="bar_graphs_category">बार ग्राफ</string>
+    <string name="ring_wave_category">रिंग और वेव</string>
+    <string name="neon_bubbles_category">नियॉन बबल्स</string>
+    <string name="settings_label">सेटिंग्स</string>
+    <string name="volume_label">आवाज़</string>
+    <string name="equalizer_label">इक्वलाइज़र</string>
+    <string name="synchronizing">सिंक्रोनाइज़ हो रहा है...</string>
+    <string name="no_lyrics_found">%1$s के लिए कोई लिरिक्स नहीं मिला</string>
+    <string name="search_lyrics_hint">लिरिक्स खोजें...</string>
+
+    <!-- Equalizer Dialog -->
+    <string name="settings_eq_title">सेटिंग्स और EQ</string>
+    <string name="sleep_timer_title">स्लीप टाइमर</string>
+    <string name="sleep_timer_active">सक्रिय: %1$02d:%2$02d</string>
+    <string name="sleep_timer_off">बंद</string>
+    <string name="off_label">बंद</string>
+    <string name="equalizer_presets_title">इक्वलाइज़र प्रीसेट</string>
+    <string name="special_effects_title">विशेष प्रभाव</string>
+    <string name="bass_boost_title">बेस बूस्ट</string>
+    <string name="virtualizer_title">वर्चुअलाइज़र (3D)</string>
+    <string name="manual_bands_title">मैनुअल बैंड</string>
+    <string name="eq_not_available">इक्वलाइज़र अभी उपलब्ध नहीं है। पहले गाना बजाएं।</string>
+    <string name="visualization_title">विज़ुअलाइज़ेशन</string>
+    <string name="visualization_desc">विज़ुअलाइज़ेशन LCD पैनल पर सक्रिय है। मोड बदलने के लिए LCD पैनल पर टैप करें।</string>
+
+    <!-- Permissions -->
+    <string name="permissions_required">संगीत चलाने के लिए अनुमतियाँ आवश्यक हैं।</string>
+
+    <!-- Mock -->
+    <string name="mock_player_active">नियॉन म्यूजिक प्लेयर सक्रिय</string>
+    <string name="mock_enjoy_visual">विज़ुअलाइज़ेशन का आनंद लें...</string>
+</resources>
