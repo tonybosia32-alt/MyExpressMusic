@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-14",
+  "stories": [
+    {
+      "id": 1,
+      "category": "History",
+      "hook": "Did you know that the first ever CD pressed was ABBA's 'The Visitors'?",
+      "story": "Commercial CD production began in August 1982. The first album to be manufactured was ABBA's 'The Visitors', though Billy Joel's '52nd Street' was the first to hit the market.",
+      "bonusFact": "The CD was co-developed by Philips and Sony."
+    }
+  ]
+}
